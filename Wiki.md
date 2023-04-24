@@ -2,8 +2,15 @@
 https://miro.com/app/board/uXjVMSKpxZ8=/?share_link_id=902584038602
 
 # Analyseren
+![image](https://user-images.githubusercontent.com/112855849/233938010-740bdb53-2851-447d-a752-3a372ac15305.png)
+
 # Ontwerpen
 # Bouwen
+```css
+<img src="<%= method.template?.url %>" loading="lazy" onerror="this.src='assets/logo.svg';" class="image-template" alt="foto van <%= method.title %>" />
+```
+
+
 # Integreren
 # Testen
 ## Eerste performancetest van oude code
