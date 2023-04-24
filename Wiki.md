@@ -5,6 +5,9 @@ https://miro.com/app/board/uXjVMSKpxZ8=/?share_link_id=902584038602
 ![image](https://user-images.githubusercontent.com/112855849/233938010-740bdb53-2851-447d-a752-3a372ac15305.png)
 
 # Ontwerpen
+![IMG_9962](https://user-images.githubusercontent.com/112855849/233948391-6f6232d8-1c14-4e04-95e2-0236923edd58.jpg)
+
+
 # Bouwen
 ```css
 <img src="<%= method.template?.url %>" loading="lazy" onerror="this.src='assets/logo.svg';" class="image-template" alt="foto van <%= method.title %>" />
