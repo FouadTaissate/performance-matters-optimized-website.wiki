@@ -13,6 +13,9 @@ https://miro.com/app/board/uXjVMSKpxZ8=/?share_link_id=902584038602
 <img src="<%= method.template?.url %>" loading="lazy" onerror="this.src='assets/logo.svg';" class="image-template" alt="foto van <%= method.title %>" />
 ```
 
+## Performance verbeteren
+We hebben images lazy in laten laden.
+We hebben images als webp in laten laden.
 
 # Integreren
 # Testen
