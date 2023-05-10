@@ -1,6 +1,14 @@
 # Teamcanvas
 https://miro.com/app/board/uXjVMSKpxZ8=/?share_link_id=902584038602
 
+# Nieuwe afspraken styleguide
+Als je veel images op dezelfde pagina in wil laden, gebruik je loading: lazy.
+
+``` ejs
+ <img src="<%= method.template?.url %>" loading="lazy"/>
+
+```
+
 # Analyseren
 ![image](https://user-images.githubusercontent.com/112855849/233938010-740bdb53-2851-447d-a752-3a372ac15305.png)
 
