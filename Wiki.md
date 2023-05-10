@@ -29,6 +29,8 @@ We hebben images als webp in laten laden.
 
 # Integreren
 # Testen
+![image](https://github.com/FouadTaissate/performance-matters-optimized-website/assets/112855849/cee34926-fd58-4161-afad-8b100afce924)
+
 ## Eerste performancetest van oude code
 https://pagespeed.web.dev/analysis/https-real-puce-wasp-slip-cyclic-app/yygohwm729?form_factor=desktop
 ![image](https://user-images.githubusercontent.com/112855849/233590501-2a660429-f9cc-4068-a859-d268fb39d619.png)
