@@ -11,6 +11,9 @@ Als je veel images op dezelfde pagina in wil laden, gebruik je loading: lazy.
 
 In de API kan je verschillende formaten van dezelfde image vinden, voor een betere performance gebruiken we .webp-bestanden.
 
+<img width="1127" alt="image" src="https://github.com/FouadTaissate/performance-matters-optimized-website/assets/112860051/1685830f-37e6-415b-9ef6-d9634c7c34c7">
+
+
 # Analyseren
 ![image](https://user-images.githubusercontent.com/112855849/233938010-740bdb53-2851-447d-a752-3a372ac15305.png)
 
