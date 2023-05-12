@@ -49,10 +49,17 @@ https://pagespeed.web.dev/analysis/https-real-puce-wasp-slip-cyclic-app/yygohwm7
 
 We hebben goed gecommuniceerd, als we niet kwamen of de les misten hebben we dat tegen elkaar gezegd. We hebben issues gemaakt en vervolgens vrijwel allemaal opgelost. Dit is de eerste keer dat we samen met project board werkten en het ging erg goed.
 
-tips tops voor Ivar:
+## tips tops voor Ivar:
 
 tips: 1. Misschien volgende keer niet op vakantie gaan in het midden van een sprint
 2. Voortaan vertellen als je nodemon gebruikt zodat je errors kan gaan voorkomen als je gaat samenwerken
 
 tops: 1. Je bent actief aanwezig op school
 2. Je kan goed communiceren met andere teamleden
+
+## Tips en tops voor Fouad
+
+Tip 1: 
+Tip 2:
+Top 1: Je hebt je goed aan de styleguide gehouden.
+Top 2: Je hebt me de waterfall functie van chrome laten zien.
