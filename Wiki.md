@@ -77,3 +77,7 @@ Lazy loading op de homepage. Images inladen als webp. Pagespeed insights gebruik
 
 ## Hoe heeft de planning uitgepakt? Hebben jullie realistische doelen gesteld?
 We begonnen de sprint met het maken van een project board. Tijdens de afgelopen weken hebben we ons er goed aan gehouden en ook nog nieuwe issues gemaakt. Achteraf is het enige wat we niet helemaal af hebben gekregen is het toepassen van de huisstijl; hier hebben we dan ook feedback van Charley op gekregen.
+
+### Wishlist
+* Huisstijl meer toepassen
+* Websites van klasgenoten samenbrengen
