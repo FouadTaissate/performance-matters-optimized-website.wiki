@@ -74,3 +74,6 @@ Top 2: Je hebt me de waterfall functie van chrome laten zien.
 
 ## Welke performance technieken hebben jullie toegepast?
 Lazy loading op de homepage. Images inladen als webp. Pagespeed insights gebruikt. SVG in plaats van echte foto's. Tenslotte natuurlijk Dont Repeat Yourself.
+
+## Hoe heeft de planning uitgepakt? Hebben jullie realistische doelen gesteld?
+We begonnen de sprint met het maken van een project board. Tijdens de afgelopen weken hebben we ons er goed aan gehouden en ook nog nieuwe issues gemaakt. Achteraf is het enige wat we niet helemaal af hebben gekregen is het toepassen van de huisstijl; hier hebben we dan ook feedback van Charley op gekregen.
