@@ -66,3 +66,6 @@ Tip 2: Meer issues aanmaken.
 Top 1: Je hebt je goed aan de styleguide gehouden.
 
 Top 2: Je hebt me de waterfall functie van chrome laten zien.
+
+## Welke performance technieken hebben jullie toegepast?
+Lazy loading op de homepage. Images inladen als webp. Pagespeed insights gebruikt. SVG in plaats van echte foto's. Tenslotte natuurlijk Dont Repeat Yourself.
