@@ -60,6 +60,9 @@ tops: 1. Je bent actief aanwezig op school
 ## Tips en tops voor Fouad
 
 Tip 1: Meer praten tijdens onze presentatie.
+
 Tip 2: Meer issues aanmaken.
+
 Top 1: Je hebt je goed aan de styleguide gehouden.
+
 Top 2: Je hebt me de waterfall functie van chrome laten zien.
